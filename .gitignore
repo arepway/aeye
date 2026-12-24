@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!ask.py
+!make_data.py
+!requirements.txt
